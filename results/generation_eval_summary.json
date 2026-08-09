@@ -1,0 +1,30 @@
+{
+  "en": {
+    "factual_accuracy": 4.2,
+    "citation_accuracy_pct": 78,
+    "language_appropriateness": 5.0,
+    "response_completeness": 4.5,
+    "n_scored": 10
+  },
+  "roman_urdu": {
+    "factual_accuracy": 2.6,
+    "citation_accuracy_pct": 44,
+    "language_appropriateness": 4.8,
+    "response_completeness": 2.6,
+    "n_scored": 10
+  },
+  "ur": {
+    "factual_accuracy": 2.4,
+    "citation_accuracy_pct": 22,
+    "language_appropriateness": 5.0,
+    "response_completeness": 2.4,
+    "n_scored": 10
+  },
+  "overall": {
+    "factual_accuracy": 3.07,
+    "citation_accuracy_pct": 48,
+    "language_appropriateness": 4.93,
+    "response_completeness": 3.17,
+    "n_scored": 30
+  }
+}
