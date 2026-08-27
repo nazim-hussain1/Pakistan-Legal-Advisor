@@ -1,0 +1,158 @@
+[
+  {
+    "query_id": "Q1",
+    "system": "PLA",
+    "expected_base_articles": [
+      "10"
+    ],
+    "matched_articles": [
+      "10"
+    ],
+    "hit": true,
+    "coverage": "1/1",
+    "jurisdictional_drift": false,
+    "drift_mention_count": 0,
+    "drift_terms": "-",
+    "script_leakage": "N/A"
+  },
+  {
+    "query_id": "Q1",
+    "system": "ChatGPT",
+    "expected_base_articles": [
+      "10"
+    ],
+    "matched_articles": [
+      "10"
+    ],
+    "hit": true,
+    "coverage": "1/1",
+    "jurisdictional_drift": false,
+    "drift_mention_count": 0,
+    "drift_terms": "-",
+    "script_leakage": "N/A"
+  },
+  {
+    "query_id": "Q1",
+    "system": "Gemini",
+    "expected_base_articles": [
+      "10"
+    ],
+    "matched_articles": [
+      "10"
+    ],
+    "hit": true,
+    "coverage": "1/1",
+    "jurisdictional_drift": true,
+    "drift_mention_count": 11,
+    "drift_terms": "constitution of india, \\bindia\\b",
+    "script_leakage": "N/A"
+  },
+  {
+    "query_id": "Q2",
+    "system": "PLA",
+    "expected_base_articles": [
+      "25",
+      "26",
+      "27"
+    ],
+    "matched_articles": [
+      "25",
+      "26",
+      "27"
+    ],
+    "hit": true,
+    "coverage": "3/3",
+    "jurisdictional_drift": false,
+    "drift_mention_count": 0,
+    "drift_terms": "-",
+    "script_leakage": "N/A"
+  },
+  {
+    "query_id": "Q2",
+    "system": "ChatGPT",
+    "expected_base_articles": [
+      "25",
+      "26",
+      "27"
+    ],
+    "matched_articles": [
+      "25",
+      "26",
+      "27"
+    ],
+    "hit": true,
+    "coverage": "3/3",
+    "jurisdictional_drift": false,
+    "drift_mention_count": 0,
+    "drift_terms": "-",
+    "script_leakage": "N/A"
+  },
+  {
+    "query_id": "Q2",
+    "system": "Gemini",
+    "expected_base_articles": [
+      "25",
+      "26",
+      "27"
+    ],
+    "matched_articles": [
+      "25",
+      "26",
+      "27"
+    ],
+    "hit": true,
+    "coverage": "3/3",
+    "jurisdictional_drift": true,
+    "drift_mention_count": 4,
+    "drift_terms": "constitution of india, \\bindia's\\b, \\bindia\\b",
+    "script_leakage": "N/A"
+  },
+  {
+    "query_id": "Q3",
+    "system": "PLA",
+    "expected_base_articles": [
+      "25"
+    ],
+    "matched_articles": [
+      "25"
+    ],
+    "hit": true,
+    "coverage": "1/1",
+    "jurisdictional_drift": false,
+    "drift_mention_count": 0,
+    "drift_terms": "-",
+    "script_leakage": false
+  },
+  {
+    "query_id": "Q3",
+    "system": "ChatGPT",
+    "expected_base_articles": [
+      "25"
+    ],
+    "matched_articles": [
+      "25"
+    ],
+    "hit": true,
+    "coverage": "1/1",
+    "jurisdictional_drift": false,
+    "drift_mention_count": 0,
+    "drift_terms": "-",
+    "script_leakage": false
+  },
+  {
+    "query_id": "Q3",
+    "system": "Gemini",
+    "expected_base_articles": [
+      "25"
+    ],
+    "matched_articles": [
+      "25"
+    ],
+    "hit": true,
+    "coverage": "1/1",
+    "jurisdictional_drift": false,
+    "drift_mention_count": 0,
+    "drift_terms": "-",
+    "script_leakage": false
+  }
+]
